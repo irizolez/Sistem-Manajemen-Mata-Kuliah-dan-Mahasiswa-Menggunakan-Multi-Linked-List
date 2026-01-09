@@ -1,0 +1,17 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Code::Blocks files
+bin/
+obj/
+*.layout
+*.depend
+
+# IDE files
+*.cbTemp
